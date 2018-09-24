@@ -5,7 +5,7 @@
 * [Prerequisites](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Prerequisites)
 * [Setting MSYS (for Windows users)](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Setting-MSYS-(for-Windows-users))
 * [Setting environment variables](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Setting-environment-variables)
-* [Flashing the first programm](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Flashing-the-first-program)
+* [Flashing the first programm](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Flashing-the-first-programm)
 
 **Deeper understanding**
 

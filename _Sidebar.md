@@ -1,4 +1,4 @@
-![ti-logo_1.png](https://github.com/LincolnUehara/uDMAonTM4C123/blob/master/doc/Figures/ti-logo.png)
+![ti-logo.png](https://github.com/LincolnUehara/uDMAonTM4C123/blob/master/doc/Figures/ti-logo.png)
 
 **Getting Started with Tiva TM4C**
 

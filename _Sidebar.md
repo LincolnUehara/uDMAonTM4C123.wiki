@@ -11,6 +11,6 @@
 **Deeper understanding**
 
 * [How this uDMA works](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/How-this-uDMA-works)
-* [Understanding the makefile](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Undestanding-the-makefile)
+* [Understanding the makefile](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Understanding-the-makefile)
 * [Using Git](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Using-Git)
 * [Other references](https://github.com/LincolnUehara/uDMAonTM4C123/wiki/Other-references)
